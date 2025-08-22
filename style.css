@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.container{
+    width: 1000px;
+    height: 500px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas: 
+    "a h y x"
+    "x y a p"
+    ;
+    gap: 5px;
+    margin: auto;
+    margin-top: 200px;
+}
+
+.item{
+    height: 200px;
+    background-color: black;
+}
+
+aside{
+    background-color: rgb(34, 41, 99);
+    grid-area: a;
+}
+
+header{
+    background-color: rgb(61, 171, 24);
+    grid-area: h;
+}
+
+.quti{
+    background-color: #3985a8;
+    grid-area: x;
+}
+
+footer{
+    background-color: rgb(160, 11, 80);
+    grid-area: y;
+}
+
+main{
+    background-color: rgb(13, 120, 170);
+    grid-area: p;
+}
